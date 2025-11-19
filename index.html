@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website</title>
+
+    <style>
+        #head{
+    color :blueviolet;
+}
+#img{
+    height:60px;
+    width:60px;
+}
+body{
+    background-color:cornflowerblue;
+}
+.main-container{
+    display:flex;
+    justify-content: center;
+    flex-direction:column;
+}
+.container input{
+  border-radius: 5%;
+  width: 500px;
+}
+.container img{
+    height:40px;
+    width:40px;
+    padding-left: 10px;
+}
+.center{
+    background-color: cornsilk;
+    display:grid;
+    justify-items: center;
+}
+.work{
+    margin :2%;
+    border:2px solid red;
+    height:40px;
+    width: 490px;
+    background-color:lightpink;
+    border-radius: 5%;
+    text-align:center;
+    margin-right: 70px;
+}
+.timing{
+    margin:2%;
+    border:2px solid red;
+    height:40px;
+    width: 400px;
+    background-color:lightpink;
+    border-radius: 5%;
+    text-align:center;
+
+}
+.remember{
+    margin:2%;
+    border:2px solid red;
+    height:40px;
+    width: 490px;
+    background-color:lightpink;
+    border-radius: 5%;
+    text-align:center;
+    margin-left: 60px;
+}
+.send{
+    margin:2%;
+    height:40px;
+    width: 500px;
+}
+.three{
+display: flex;
+justify-content: center;
+align-items:center;
+width: 100%;
+gap:30px;
+
+}
+.style{
+    display:flex;
+    justify-content:center;
+    align-items:center; 
+    gap: 30px;
+    margin-top: 20px;
+   
+}
+.saved img {
+    height: 70px;
+    width: 70px;
+    border-radius:20%;
+}
+
+.bottom{
+    display: flex;
+    justify-content: center;
+    color:red
+}
+.successful{
+    position: fixed;
+    top:50%;
+    left:50%;
+    transform: translate(-50%,-50%);
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 15px;
+    z-index : 9999; /*it lies the div on top of all divs */
+    display: none;
+}
+
+
+    </style>
+</head>
+<body>
+ <div class ="main-container"> 
+         <div class ="center">
+             <h1 id = "head"><u>TO-DO APP</u></h1>
+             <img  id = "img" src ="https://img.icons8.com/liquid-glass-color/1200/add.jpg" >
+         </div>
+
+         <div class="three">
+            <div class ="work"><b>ENTER TODAY'S TARGET HERE</b></div>
+            <div class = "timing"><b>SET TIME HERE</b></div>
+            <div class="remember"><b>DESCRIPTION</b></div>
+            <div class="send"></div>
+         </div>
+
+         <div class ="container"></div>
+         <div class="bottom">
+         <div class="style">
+         <select class="options" value="TIMELINE">
+            <option><b>TODAY</b></option>
+            <option><b>TOMORROW</b></option>
+            <option>FUTURE</option>
+         </select>
+         <div class="saved">
+            <img src ="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJQAAACUCAMAAABC4vDmAAAAolBMVEX///9HjPfx8vLm5+giZtM3feLQ0tM6hvcnduCtxPK3zvtDiPHT1dbj5OUtg/rL0Nbm6/Pc3d6gvvUHXtIjfviSsefZ2NH29fKuv+H4+fnW3OcobNc6furN0+Spvevt7OmhtuAjcuFvnerx9f2/1fzi7P1fkOgAauLR2/DV4/2CrvoAVNBknPltovpZlvhGguORp97I2fdli9hYg9jAyNZ/pesJvWu2AAACWklEQVR4nO3b/3OaMBjHcSNEwhcVpVOrdgpYbe2q3br+///adENGcr22eQhcun3ev5O+7mmOEw2dDkIIIYQQQuhTlG+CSl/l7mJKjhMHwX0N0n7gVUukHmYOoX7UG155g2+3VNOjx6QWbrVktiKiBox5h5yG2ismk6iTijSrfMAaRDFGmtVGHRQRNb+5JKMYZVaBGdT6WLRwn2QUZVZmUHN+aeEmNzKKMKsWUOwQW4hiR83baCuo8Ki3r9pBca61r1pCiaOOqq1JcR1VayixtRDF0+8WooQPFFBAAQUUUP8iyrUItbhkEyqpXGELqv/jofya5rlvCcpZzdZFv786sgPlrMosQsmNepF1qFGv1+yknlYj3aKTaTLzTKJCCeWK6Pw3dIuiR2YSxZbSrJLnnxP9hi+eWdSJJXXMvuiWHaRljaCUPP2UHdEAqnZAAQUUUEABBRQBRfhY8ObHBBOo/bhevu+/mEZtutN6nZ6zoplRlDeedmt2fu6brE0+OAxup9fvXnXd7XY6b6LMPmJdxV1bUbX/fUABBRRQQAEFFFBAAQUUUEAB9flRdQMKqPJa86iQjgovP2UvzaKWxbILCmpZ/t5vFiXKdYH631DlSZKGNjoJxcI/ZzVC07eEYl1u483TRhS3EMUJqFDOHKpYkOujfMHl0jnhDJ7aGZUqC4vgw6hcvXbXbwiVarwklimjSofaZ/BeO5YXqSiRfdzUybdCQRGO4L1yKE9Bia3W23R5lopKOzOo3nBXXTXNdN8czQP/b+PYwJ46FY8riwbEl6QRQgghhBBCbfcLEWrYB5aDwzIAAAAASUVORK5CYII=">
+            </div>
+         </div>
+
+     </div>
+        
+</div>   
+         <script>let body = document.querySelector("body");
+         let img1 = document.querySelector("#img");
+         let style =document.querySelector(".style");
+         let saved = document.querySelector(".saved");
+         let container = document.querySelector(".container");
+
+
+
+     container.style.display= "grid" ; /* activates grid */
+     container.style.gridTemplateColumns = "repeat(4, 1fr)"; /* 3 equal columns */
+     container.style.gap="30px"; /* space between items */
+
+             let inputs =[];
+     img1.addEventListener("click",() =>{
+      
+            for(let i = 0; i < 3; i++){
+            const input = document.createElement("input");
+            input.type ="text";
+            input.style.padding ="8px";
+            input.style.fontSize ="16px";
+            input.style.margin="6px";
+            input.style.outline="none";
+            input.style.gap="150px";
+            input.style.display="flex";
+            input.style.flexDirection="space-around";
+        if(i == 1){
+            input.style.width = "70%";
+            input.style.paddingLeft="20%";
+        }
+        else{
+            input.style.width ="90%";
+        }
+      container.appendChild(input);
+      inputs.push(input);
+    }
+            const send = document.createElement("img");
+            send.src="https://static.vecteezy.com/system/resources/previews/026/632/824/non_2x/send-icon-symbol-design-illustration-vector.jpg"
+            send.style.width = "40px";
+            send.style.height = "40px";
+            send.style.cursor = "pointer";      
+            container.appendChild(send);
+           
+  
+
+             send.addEventListener("click",() =>{
+                    let task = inputs[0].value;
+                    let val= inputs[1].value;
+                    let desc=inputs[2].value;
+
+                    if(task.trim() == ""){
+                        alert("ENTER YOUR TASK FIRST ");
+                        return;
+                    }
+
+                    let finalData = task+ " | "+val+" | " + desc +" | ";
+                    localStorage.setItem(task,finalData)
+                         
+                      let popup = document.createElement("div");
+                      popup.classList.add("successful");
+                      document.body.appendChild(popup);
+                      popup.style.display="block";
+                      
+                      let head = document.createElement('h2');
+                      head.innerText="YOUR TASK IS SAVED !";
+                      head.style.color="GREEN";
+                      popup.appendChild(head);
+
+                      
+                      setTimeout(() =>{
+                        popup.remove();
+                      },2000);
+
+                      let img2 = document.createElement("img");
+                      img2.src="./images.png";
+                      popup.appendChild(img2);
+                    })
+
+})
+
+    </script>
+</body>
+</html>
